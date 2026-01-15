@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Product</title>
+</head>
+<body>
+    <h1>Create Product</h1>
+    <h2>Detail Product</h2>
+
+    <!-- form -->
+    <form action="">
+        <label for="product name">Product name :</label><br>
+        <input type="text" id="product name" name="product name"><br><br>
+
+        <p><label for="product category">Product category</label></p>
+           <select name="product category" id="product category">
+                <option value="nasi padang">Nasi Padang</option>
+                <option value="nasi uduk">Nasi Uduk</option>
+                <option value="nasi kuning">Nasi Kuning</option>
+           </select>
+
+    <!-- radio buttton -->
+     <p>Product name :</p>
+        <input type="radio" name="product name" id="new" value="new product">
+        <label for="new">Brand New</label><br><br>
+
+        <input type="radio" name="product name" id="2nd" value="2nd product">
+        <label for="2nd">Second Hank</label><br><br>
+
+        <input type="radio" name="product name" id="refurbished" value="refurbished product">
+        <label for="refurbished">Refurbished</label>
+
+    <!-- file -->
+     <p>Image of Product</p>
+        <input type="file" name="product image" id="product image">
+
+    <!-- text area -->
+        <p>
+            <label for="additional description">Additional Description</label><br>
+        </p>
+            <textarea name="additional description" id="additional description" cols="30" rows="10"></textarea><br><br>
+
+    <!-- number -->
+        <label for="price">Product Price :</label><br>
+        <input type="number" id="price" name="price" placeholder="100$"><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
